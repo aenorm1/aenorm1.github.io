@@ -142,7 +142,9 @@ nav > * {
         flex-direction: column;
         align-items: center;
         justify-content: flex-start;
-        z-index: 1001;
+        /* Negative z-index keeps the menu behind the header bar (but still
+           above the page), so it slides out from underneath the header */
+        z-index: -1;
         box-shadow: -2px 0 5px rgba(0,0,0,0.1);
         transform: translateY(-100%);
         opacity: 0;
