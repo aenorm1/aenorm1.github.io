@@ -134,13 +134,18 @@ nav > * {
     .nav-links {
         position: fixed;
         top: 120px;
-        left: 0;
-        right: 0;
-        width: 100vw;
+        /* Compact panel under the hamburger, only as wide as its links,
+           instead of a full-width bar with empty space either side */
+        left: auto;
+        right: 1.5rem;
+        width: max-content;
         margin-left: 0;
         margin-right: 0;
-        padding: 0.75rem 0;
+        padding: 0.75rem 2rem 1rem;
         gap: 0.5rem;
+        border: 4px solid var(--white);
+        border-top: none;
+        border-radius: 0 0 12px 12px;
         background-image: linear-gradient(rgba(44, 62, 80, 0.4), rgba(44, 62, 80, 0.4)),
                           url('images/national-cancer-institute-L7en7Lb-Ovc-unsplash.jpg');
         background-size: cover;
@@ -152,7 +157,7 @@ nav > * {
         /* Negative z-index keeps the menu behind the header bar (but still
            above the page), so it slides out from underneath the header */
         z-index: -1;
-        box-shadow: 0 4px 0 var(--white), 0 10px 24px rgba(0, 0, 0, 0.35);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
         transform: translateY(-100%);
         visibility: hidden;
     }
