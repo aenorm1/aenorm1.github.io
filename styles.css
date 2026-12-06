@@ -1233,6 +1233,8 @@ html, body {
 .hero,
 .intro-summary,
 .quick-link-card,
-.skill-category li {
+.skill-category li,
+.contact-form input,
+.contact-form textarea {
     border: 2px solid #000;
 }
