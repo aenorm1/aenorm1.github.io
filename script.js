@@ -1,20 +1,27 @@
 const burger = document.querySelector('.burger');
 const nav = document.querySelector('.nav-links');
 
-burger.addEventListener('click', () => {
-    // Toggle Nav
-    nav.classList.toggle('nav-active');
-    // Burger Animation
-    burger.classList.toggle('toggle');
-});
+if (burger && nav) {
+    burger.addEventListener('click', () => {
+        // Only animate the menu when the user opens or closes it
+        nav.classList.add('nav-animate');
+        // Toggle Nav
+        nav.classList.toggle('nav-active');
+        // Burger Animation
+        burger.classList.toggle('toggle');
+    });
 
-// Fix nav state on resize
-window.addEventListener('resize', () => {
-    if (window.innerWidth > 768) {
-        nav.classList.remove('nav-active');
-        burger.classList.remove('toggle');
-    }
-});
+    // Fix nav state on resize
+    window.addEventListener('resize', () => {
+        // Turn the animation off while resizing, so the menu doesn't
+        // flash open and slide away when the layout switches to mobile
+        nav.classList.remove('nav-animate');
+        if (window.innerWidth > 768) {
+            nav.classList.remove('nav-active');
+            burger.classList.remove('toggle');
+        }
+    });
+}
 
 function handleSubmit(event) {
     event.preventDefault();
@@ -102,4 +109,3 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
-} 
