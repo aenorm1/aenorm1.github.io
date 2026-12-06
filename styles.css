@@ -83,6 +83,7 @@ nav > * {
     display: flex;
     list-style: none;
     margin-left: -2rem;
+    margin-right: 3rem;
     justify-content: center;
     gap: 2rem;
 }
@@ -131,6 +132,7 @@ nav > * {
         right: 0;
         width: 100vw;
         margin-left: 0;
+        margin-right: 0;
         padding-left: 0;
         background-image: url('images/national-cancer-institute-L7en7Lb-Ovc-unsplash.jpg');
         background-size: cover;
