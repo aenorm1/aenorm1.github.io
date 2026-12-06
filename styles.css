@@ -1211,3 +1211,22 @@ html, body {
         font-size: 1rem;
     }
 } 
+/* Black perimeter around every white content box */
+.about-content,
+.project-pyramid,
+.project-card,
+.skill-category,
+.contact-container,
+.outreach-grid,
+.outreach-card,
+.download-links-container,
+.project-detail,
+.outreach-detail,
+.publication-card,
+.patent-card,
+.coming-soon,
+.hero,
+.intro-summary,
+.quick-link-card {
+    border: 2px solid #000;
+}
