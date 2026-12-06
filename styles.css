@@ -631,7 +631,7 @@ section.patents h2 {
 footer {
     /* Left-aligned, lining up with the picture and name in the header */
     text-align: left;
-    padding: 2rem 3rem;
+    padding: 2.6rem 3rem 1.4rem;
     font-size: 1.3rem;
     background-color: rgba(44, 62, 80, 0.95);
     /* Same image, navy tint and white frame line as the header, so the
@@ -692,7 +692,7 @@ footer {
         margin-left: 1.5rem;
     }
     footer {
-        padding: 2rem 1.5rem;
+        padding: 2.6rem 1.5rem 1.4rem;
     }
 }
 
