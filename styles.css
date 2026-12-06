@@ -1227,6 +1227,7 @@ html, body {
 .coming-soon,
 .hero,
 .intro-summary,
-.quick-link-card {
+.quick-link-card,
+.skill-category li {
     border: 2px solid #000;
 }
