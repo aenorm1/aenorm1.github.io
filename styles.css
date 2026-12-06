@@ -629,8 +629,9 @@ section.patents h2 {
 
 /* Footer */
 footer {
-    text-align: center;
-    padding: 2rem;
+    /* Left-aligned, lining up with the picture and name in the header */
+    text-align: left;
+    padding: 2rem 3rem;
     background-color: rgba(44, 62, 80, 0.95);
     /* Same image, navy tint and white frame line as the header, so the
        footer closes the page the way the header opens it */
@@ -688,6 +689,9 @@ footer {
     }
     .logo-with-image {
         margin-left: 1.5rem;
+    }
+    footer {
+        padding: 2rem 1.5rem;
     }
 }
 
