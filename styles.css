@@ -147,14 +147,14 @@ nav > * {
         z-index: -1;
         box-shadow: -2px 0 5px rgba(0,0,0,0.1);
         transform: translateY(-100%);
-        opacity: 0;
         visibility: hidden;
     }
     /* Added by script.js on burger click, removed on resize, so the menu
        only animates when toggled and not when the window is resized */
     .nav-links.nav-animate {
+        /* Slide only, no fade. Visibility is transitioned so the menu stays
+           visible until the slide-up finishes */
         transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
-                    opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
                     visibility 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     }
     .nav-links::before {
@@ -162,7 +162,6 @@ nav > * {
     }
     .nav-links.nav-active {
         transform: translateY(0);
-        opacity: 1;
         visibility: visible;
     }
     .nav-links > * {
