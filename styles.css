@@ -626,9 +626,17 @@ footer {
     text-align: center;
     padding: 2rem;
     background-color: rgba(44, 62, 80, 0.95);
+    /* Same image, navy tint and white frame line as the header, so the
+       footer closes the page the way the header opens it */
+    background-image: linear-gradient(rgba(44, 62, 80, 0.4), rgba(44, 62, 80, 0.4)),
+                      url('images/1700147900834.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 -4px 0 var(--white), 0 -10px 24px rgba(0, 0, 0, 0.35);
     color: var(--white);
     margin-top: 2rem;
-    text-shadow: 1px 1px 1px rgba(0,0,0,0.2);
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
 }
 
 /* Logo with image styles */
