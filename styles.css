@@ -618,6 +618,18 @@ footer {
     display: flex;
     align-items: center;
     gap: 0.75rem;
+    margin-left: 3rem;
+}
+
+/* Narrow desktop widths: tighten header spacing so the name and links don't collide */
+@media (min-width: 769px) and (max-width: 900px) {
+    .logo-with-image {
+        margin-left: 1.5rem;
+    }
+    .nav-links {
+        margin-right: 1.5rem;
+        gap: 1.25rem;
+    }
 }
 
 .logo-img {
@@ -641,6 +653,9 @@ footer {
     .logo-img {
         width: 32px;
         height: 32px;
+    }
+    .logo-with-image {
+        margin-left: 1.5rem;
     }
 }
 
