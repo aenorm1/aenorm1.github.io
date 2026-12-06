@@ -402,6 +402,15 @@ section.patents h2 {
     box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
+/* Matching white frames so the About photos read as one set and tie in
+   with the white text card below, instead of floating on the background */
+.about-img, .about-img-extra {
+    border: 6px solid var(--white);
+    border-radius: 12px;
+    background-color: var(--white);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
 @media (max-width: 700px) {
     .about-images-row {
         flex-direction: column;
