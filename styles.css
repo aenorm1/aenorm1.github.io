@@ -19,7 +19,10 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     color: var(--text-color);
-    background-image: url('images/prosthetics_bg.jpg');
+    /* Navy tint (same colour as the header overlay) so the page background,
+       header image and mobile menu image share one tone */
+    background-image: linear-gradient(rgba(44, 62, 80, 0.35), rgba(44, 62, 80, 0.35)),
+                      url('images/prosthetics_bg.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -53,6 +56,9 @@ nav {
     background-position: center;
     background-repeat: no-repeat;
     position: relative;
+    /* White frame line under the header, matching the photo frames, with a
+       soft shadow so the header eases into the page background */
+    box-shadow: 0 4px 0 var(--white), 0 10px 24px rgba(0, 0, 0, 0.35);
 }
 
 nav::before {
@@ -135,7 +141,8 @@ nav > * {
         margin-right: 0;
         padding-left: 0;
         gap: 2rem;
-        background-image: url('images/national-cancer-institute-L7en7Lb-Ovc-unsplash.jpg');
+        background-image: linear-gradient(rgba(44, 62, 80, 0.4), rgba(44, 62, 80, 0.4)),
+                          url('images/national-cancer-institute-L7en7Lb-Ovc-unsplash.jpg');
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
@@ -145,7 +152,7 @@ nav > * {
         /* Negative z-index keeps the menu behind the header bar (but still
            above the page), so it slides out from underneath the header */
         z-index: -1;
-        box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+        box-shadow: 0 4px 0 var(--white), 0 10px 24px rgba(0, 0, 0, 0.35);
         transform: translateY(-100%);
         visibility: hidden;
     }
